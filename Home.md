@@ -1,4 +1,4 @@
-Welcome to the Frsky2Mavlink wiki!
+Convert Frsky passthru telemetry back to Mavlink
 
 Hey Guys
 
